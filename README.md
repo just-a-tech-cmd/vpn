@@ -81,8 +81,8 @@
 • СБП через ЮKassa и Telegram Stars ⭐ — выбор способа прямо в боте, без перехода на сторонние страницы кроме самой оплаты.
 • Фоновый опрос платежей каждые 30 секунд подстраховывает ручную проверку: даже если покупатель закрыл бота сразу после оплаты, баланс зачислится автоматически.
 
-<img width="591" height="1280" alt="photo_2026-12-05_15-56-33" src="https://github.com/user-attachments/assets/4c9ebebf-8b54-4c3b-b35e-bbaeccf69615" />
-<img width="591" height="1280" alt="photo_2026-12-05_15-55-07" src="https://github.com/user-attachments/assets/ed86f263-1724-40d1-9785-613e63e683fd" />
+<img width="433" height="614" alt="image" alt="photo_2026-12-05_15-56-33" src="https://github.com/user-attachments/assets/4c9ebebf-8b54-4c3b-b35e-bbaeccf69615" />
+<img width="433" height="614" alt="image" alt="photo_2026-12-05_15-55-07" src="https://github.com/user-attachments/assets/ed86f263-1724-40d1-9785-613e63e683fd" />
 
 
 
