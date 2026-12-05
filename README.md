@@ -51,7 +51,8 @@
 Полный доступ к AI-сервисам (Gemini, ChatGPT, Claude): Использование чистых IP-адресов на нодах позволяет беспрепятственно работать с нейросетями и зарубежными сервисами
 без регулярных банов, "капч" и ошибок доступа, с которыми сталкиваются пользователи обычных VPN.
 
-<img width="433" height="614" alt="image" src="https://github.com/user-attachments/assets/767dc610-adad-4ede-afd2-5c79f82b9d98" />
+<img width="983" height="628" alt="Снимок экрана 2026-12-05 154104" src="https://github.com/user-attachments/assets/e0754bdd-abc6-47d8-937f-ff134d0c33bc" />
+
 
 
 🛒 SUSLIK_SHOP
