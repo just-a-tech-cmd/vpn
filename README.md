@@ -111,6 +111,7 @@
 💰 Первые продажи
 Убедившись, что всё отлично работает, клиенты обоих продуктов экосистемы охотно покупают прямо в боте, принося первый доход. На данный момент суммарная выручка составила уже 30 000 ₽.
 
-<img width="433" height="614" alt="image" src="https://github.com/user-attachments/assets/5f6bfdb6-2a88-4575-813d-8b7c8cee0781" />
+<img width="433" height="614" alt="photo_2026-12-06_12-45-22" src="https://github.com/user-attachments/assets/94151f6d-1c00-4ba7-9a54-686f4454d27c" />
+
 <img width="433" height="614" alt="image" src="https://github.com/user-attachments/assets/8a080bee-3cd0-4eab-8a02-cad79c571805" />
 
