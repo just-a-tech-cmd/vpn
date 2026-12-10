@@ -115,3 +115,14 @@
 
 <img width="433" height="614" alt="image" src="https://github.com/user-attachments/assets/8a080bee-3cd0-4eab-8a02-cad79c571805" />
 
+
+
+
+Пример работы сервиса и пример оплаты:
+
+https://youtube.com/shorts/UzuPxa_Icts?is=dGwrKVajCaNwWIR6
+
+https://youtube.com/shorts/8MRF34HM8-0?is=5qbfwo3T2raicrdg
+
+
+
